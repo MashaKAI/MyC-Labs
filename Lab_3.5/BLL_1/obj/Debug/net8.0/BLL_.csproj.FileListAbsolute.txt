@@ -1,0 +1,15 @@
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\bin\Debug\net8.0\BLL_.deps.json
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\bin\Debug\net8.0\BLL_.dll
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\bin\Debug\net8.0\BLL_.pdb
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\bin\Debug\net8.0\DAL_.dll
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\bin\Debug\net8.0\DAL_.pdb
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.AssemblyInfo.cs
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.csproj.Up2Date
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.dll
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\refint\BLL_.dll
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\BLL_.pdb
+C:\Users\Asus\source\repos\LAB_3.5\BLL_1\obj\Debug\net8.0\ref\BLL_.dll

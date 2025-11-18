@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63A3AAC9-8086-4B3C-A6F4-D9F688843267}|Lab_3.4\\Lab_3.4.csproj|c:\\users\\artem\\source\\repos\\lab_3.4\\lab_3.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A3AAC9-8086-4B3C-A6F4-D9F688843267}|Lab_3.4\\Lab_3.4.csproj|solutionrelative:lab_3.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63A3AAC9-8086-4B3C-A6F4-D9F688843267}|Lab_3.4\\Lab_3.4.csproj|c:\\users\\artem\\source\\repos\\lab_3.4\\lab_3.4\\mathcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A3AAC9-8086-4B3C-A6F4-D9F688843267}|Lab_3.4\\Lab_3.4.csproj|solutionrelative:lab_3.4\\mathcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63A3AAC9-8086-4B3C-A6F4-D9F688843267}|Lab_3.4\\Lab_3.4.csproj|c:\\users\\artem\\source\\repos\\lab_3.4\\lab_3.4\\matheventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63A3AAC9-8086-4B3C-A6F4-D9F688843267}|Lab_3.4\\Lab_3.4.csproj|solutionrelative:lab_3.4\\matheventargs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 115,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MathComponent.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\Lab_3.4\\MathComponent.cs",
+              "RelativeDocumentMoniker": "Lab_3.4\\MathComponent.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\Lab_3.4\\MathComponent.cs",
+              "RelativeToolTip": "Lab_3.4\\MathComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:18:46.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MathEventArgs.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\Lab_3.4\\MathEventArgs.cs",
+              "RelativeDocumentMoniker": "Lab_3.4\\MathEventArgs.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\Lab_3.4\\MathEventArgs.cs",
+              "RelativeToolTip": "Lab_3.4\\MathEventArgs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:09:40.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\Lab_3.4\\Program.cs",
+              "RelativeDocumentMoniker": "Lab_3.4\\Program.cs",
+              "ToolTip": "C:\\Users\\artem\\source\\repos\\Lab_3.4\\Lab_3.4\\Program.cs",
+              "RelativeToolTip": "Lab_3.4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:53:43.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

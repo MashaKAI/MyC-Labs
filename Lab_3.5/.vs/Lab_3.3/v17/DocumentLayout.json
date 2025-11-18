@@ -1,0 +1,416 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47EC3037-6E16-400D-A48F-1A9A4C25CA8F}|TestProject\\TestProject.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\testproject\\mockdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47EC3037-6E16-400D-A48F-1A9A4C25CA8F}|TestProject\\TestProject.csproj|solutionrelative:testproject\\mockdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47EC3037-6E16-400D-A48F-1A9A4C25CA8F}|TestProject\\TestProject.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\testproject\\entityservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47EC3037-6E16-400D-A48F-1A9A4C25CA8F}|TestProject\\TestProject.csproj|solutionrelative:testproject\\entityservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\providers\\personconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\providers\\personconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D586F563-302D-4AC8-AC25-BA1145DE53E8}|PL\\PL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D586F563-302D-4AC8-AC25-BA1145DE53E8}|PL\\PL.csproj|solutionrelative:pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D586F563-302D-4AC8-AC25-BA1145DE53E8}|PL\\PL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\pl\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D586F563-302D-4AC8-AC25-BA1145DE53E8}|PL\\PL.csproj|solutionrelative:pl\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\base\\personmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\base\\personmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\exceptions\\datavalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\exceptions\\datavalidationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\mappers\\personmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\personmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\models\\acrobatmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\models\\acrobatmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\models\\taxidrivermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\models\\taxidrivermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\entityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\entityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\bll\\providerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A7D446-FAE1-4B3A-8744-7BC244C8F3FA}|BLL\\BLL.csproj|solutionrelative:bll\\providerfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\entities\\acrobat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\entities\\acrobat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\entities\\taxidriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\entities\\taxidriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\interfaces\\baseperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\interfaces\\baseperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\providers\\binaryprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\providers\\binaryprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\providers\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\providers\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\providers\\jsonprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\providers\\jsonprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\lab_3.3\\entitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{361206E0-1D6F-4DDD-8F99-376C2B0B1383}|Lab_3.3\\DAL.csproj|solutionrelative:lab_3.3\\entitycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47EC3037-6E16-400D-A48F-1A9A4C25CA8F}|TestProject\\TestProject.csproj|c:\\users\\asus\\source\\repos\\lab_3.5\\testproject\\testproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{47EC3037-6E16-400D-A48F-1A9A4C25CA8F}|TestProject\\TestProject.csproj|solutionrelative:testproject\\testproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 541,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Base\\PersonModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Base\\PersonModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Base\\PersonModel.cs",
+              "RelativeToolTip": "BLL\\Base\\PersonModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:33:51.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\PL\\Menu.cs",
+              "RelativeDocumentMoniker": "PL\\Menu.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\PL\\Menu.cs",
+              "RelativeToolTip": "PL\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:21:02.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\PL\\Program.cs",
+              "RelativeDocumentMoniker": "PL\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\PL\\Program.cs",
+              "RelativeToolTip": "PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:43:48.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\PersonConverter.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Providers\\PersonConverter.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\PersonConverter.cs",
+              "RelativeToolTip": "Lab_3.3\\Providers\\PersonConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:29:51.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Exceptions\\DataValidationException.cs",
+              "RelativeDocumentMoniker": "BLL\\Exceptions\\DataValidationException.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Exceptions\\DataValidationException.cs",
+              "RelativeToolTip": "BLL\\Exceptions\\DataValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:20:36.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersonMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Mappers\\PersonMapper.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\PersonMapper.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Mappers\\PersonMapper.cs",
+              "RelativeToolTip": "BLL\\Mappers\\PersonMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:36:25.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MockDataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\TestProject\\MockDataProvider.cs",
+              "RelativeDocumentMoniker": "TestProject\\MockDataProvider.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\TestProject\\MockDataProvider.cs*",
+              "RelativeToolTip": "TestProject\\MockDataProvider.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:45:37.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntityServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\TestProject\\EntityServiceTests.cs",
+              "RelativeDocumentMoniker": "TestProject\\EntityServiceTests.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\TestProject\\EntityServiceTests.cs",
+              "RelativeToolTip": "TestProject\\EntityServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:28:55.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AcrobatModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Models\\AcrobatModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\AcrobatModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Models\\AcrobatModel.cs",
+              "RelativeToolTip": "BLL\\Models\\AcrobatModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:35:54.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\StudentModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Models\\StudentModel.cs",
+              "RelativeToolTip": "BLL\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:34:09.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaxiDriverModel.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Models\\TaxiDriverModel.cs",
+              "RelativeDocumentMoniker": "BLL\\Models\\TaxiDriverModel.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\Models\\TaxiDriverModel.cs",
+              "RelativeToolTip": "BLL\\Models\\TaxiDriverModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:35:11.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EntityService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\EntityService.cs",
+              "RelativeDocumentMoniker": "BLL\\EntityService.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\EntityService.cs",
+              "RelativeToolTip": "BLL\\EntityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:37:07.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProviderFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\ProviderFactory.cs",
+              "RelativeDocumentMoniker": "BLL\\ProviderFactory.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\BLL\\ProviderFactory.cs",
+              "RelativeToolTip": "BLL\\ProviderFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:40:48.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Acrobat.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Entities\\Acrobat.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Entities\\Acrobat.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Entities\\Acrobat.cs",
+              "RelativeToolTip": "Lab_3.3\\Entities\\Acrobat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:28:13.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Entities\\Student.cs",
+              "RelativeToolTip": "Lab_3.3\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:26:06.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaxiDriver.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Entities\\TaxiDriver.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Entities\\TaxiDriver.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Entities\\TaxiDriver.cs",
+              "RelativeToolTip": "Lab_3.3\\Entities\\TaxiDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:27:32.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BasePerson.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Interfaces\\BasePerson.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Interfaces\\BasePerson.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Interfaces\\BasePerson.cs",
+              "RelativeToolTip": "Lab_3.3\\Interfaces\\BasePerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:23:47.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BinaryProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\BinaryProvider.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Providers\\BinaryProvider.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\BinaryProvider.cs",
+              "RelativeToolTip": "Lab_3.3\\Providers\\BinaryProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:54:29.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\DataProvider.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Providers\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\DataProvider.cs",
+              "RelativeToolTip": "Lab_3.3\\Providers\\DataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:29:31.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JsonProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\JsonProvider.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\Providers\\JsonProvider.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\Providers\\JsonProvider.cs",
+              "RelativeToolTip": "Lab_3.3\\Providers\\JsonProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:20:10.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EntityContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\EntityContext.cs",
+              "RelativeDocumentMoniker": "Lab_3.3\\EntityContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\Lab_3.3\\EntityContext.cs",
+              "RelativeToolTip": "Lab_3.3\\EntityContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T21:32:19.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TestProject",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\TestProject\\TestProject.csproj",
+              "RelativeDocumentMoniker": "TestProject\\TestProject.csproj",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Lab_3.5\\TestProject\\TestProject.csproj",
+              "RelativeToolTip": "TestProject\\TestProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T12:20:08.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 141,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
